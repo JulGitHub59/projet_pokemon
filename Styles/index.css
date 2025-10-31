@@ -1,0 +1,55 @@
+
+.card{
+    background-color: white;
+    color: var(--title-color);
+    font-family: var(--font-style);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* Flex grow : 1 dit que tout mes card vont faire 1 * 25% */
+    flex-grow: 1;
+    /* La taille ou commence mon flex grow */
+    flex-basis: 25%;
+    height: 400px;
+    border-radius: 25px;
+    box-shadow: 2px 2px 10px var(--yellow-pokemon);
+}
+
+.card > img {
+    width: 60%;
+    max-height: 250px;
+}
+
+.card > h2{
+    font-size: 2rem;
+    text-transform: capitalize;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-width: 90%;
+}
+
+.card:hover{
+    scale: 1.1;
+    cursor: pointer;
+}
+
+#pokemons{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 5%;
+    row-gap: 30px;
+    width: 90vw;
+}
+
+#search{
+    font-size: 2rem;
+    outline: none;
+    border: none;
+    border-radius: 25px;
+    text-align: center;
+    margin-bottom: 30px;
+    width: 50vw;
+}
